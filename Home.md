@@ -1,0 +1,1 @@
+You are probably looking for [luau-web/wiki](https://github.com/xNasuni/luau-web/wiki) and not this wiki.
